@@ -1,3 +1,25 @@
+# SplitMate – Smart Expense Sharing App
+
+\<p align="center">   \<strong>Share expenses effortlessly. Settle up without the math.\</strong> \</p>
+
+\<p align="center">   \<a href="[https://split-mate-lake.vercel.app/login](https://split-mate-lake.vercel.app/login)">🚀 Live Demo\</a> |   \<a href="[https://github.com/Wilbright23/SplitMate](https://github.com/Wilbright23/SplitMate)">💻 GitHub Repository\</a> \</p>
+
+A modern React-based expense-sharing application that helps friends and groups manage shared expenses, track balances, split bills and simplify settlements.
+
+## Key Highlights
+
+- Three expense splitting modes: Equal, Exact and Percentage.
+- Automatic balance calculation.
+- Smart debt simplification.
+- Group and member management.
+- Expense tracking and settlement history.
+- Responsive dashboard.
+
+## Tech Stack
+
+React.js | Redux Toolkit | JavaScript | Tailwind CSS | Vite | React Router | Local Storage
+
+
 # SplitMate — Expense Sharing App
 
 SplitMate is a modern, responsive frontend-only expense sharing web application inspired by Splitwise. Built with **React**, **Redux Toolkit**, **React Router DOM**, **Tailwind CSS**, **Lucide React**, and **Vite**. All data persists locally in the browser using **Local Storage**.
